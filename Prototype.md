@@ -1,6 +1,6 @@
 # DEMO ATM FINDER REACT NATIVE 
 ## I. GUI:
-* Gồm các thành phần :
+* Gồm các thành phần ( từ trái sang phải ):
 * Splash Screenen
 * Màn hình chính ( thanh search box, button find, gps, ... )
 * Màn hình hiển thị ATM gần nhất 
