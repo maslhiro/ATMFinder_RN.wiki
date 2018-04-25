@@ -1,1 +1,1 @@
-Welcome to the DemoMap_RN wiki!
+# Welcome to the ATM Finger App with React Native wiki!
